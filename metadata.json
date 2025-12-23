@@ -1,0 +1,5 @@
+{
+  "name": "GPS Map Cam Editor",
+  "description": "A specialized tool to edit timestamps on GPS Map Camera photos using AI. Upload a photo, select a new date, and regenerate the overlay text seamlessly.",
+  "requestFramePermissions": []
+}
